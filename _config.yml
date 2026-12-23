@@ -1,0 +1,14 @@
+title: Bhanuka Weerasekara
+description: Moodle and web developer in Kandy, Sri Lanka. Custom plugins, migrations and server administration.
+email: bhanukasmail@gmail.com
+
+# Add full profile URLs to show them on the Contact page. Leave empty to hide.
+github_url: ""
+linkedin_url: ""
+
+permalink: /blog/:title/
+exclude:
+  - README.md
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, nav: blog }

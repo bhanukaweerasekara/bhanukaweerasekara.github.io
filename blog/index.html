@@ -1,0 +1,24 @@
+---
+layout: default
+title: Blog
+nav: blog
+permalink: /blog/
+description: Notes on Moodle, PHP and servers by Bhanuka Weerasekara.
+---
+<div class="wrap head">
+  <h1>Blog</h1>
+  <p class="lead">Notes on Moodle, PHP and running servers.</p>
+</div>
+<section class="wrap posts">
+{% if site.posts.size == 0 %}
+  <p class="empty">No posts yet. In the meantime, <a href="{{ '/projects/' | relative_url }}">see my projects</a>.</p>
+{% else %}
+  <ul>
+  {% for post in site.posts %}
+    <li><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %B %Y' }}</time></p>
+      <p>{{ post.description }}</p></li>
+  {% endfor %}
+  </ul>
+{% endif %}
+</section>

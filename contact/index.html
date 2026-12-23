@@ -1,0 +1,38 @@
+---
+layout: default
+title: Contact
+nav: contact
+permalink: /contact/
+description: Get in touch with Bhanuka Weerasekara about Moodle and web development work.
+---
+<div class="wrap head">
+  <h1>Contact</h1>
+  <p class="lead">Email me about a Moodle project, a web application or a role on your team.</p>
+</div>
+<section class="mailband">
+  <div class="wrap">
+    <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <button class="btn" type="button" id="copy" data-email="{{ site.email }}" hidden>Copy email</button>
+    <span id="copied" role="status"></span>
+  </div>
+</section>
+<section class="wrap split">
+  <h2>Details</h2>
+  <dl class="skills">
+    <div><dt>Location</dt><dd>Kandy, Sri Lanka (UTC+5:30)</dd></div>
+    {% if site.github_url != "" %}<div><dt>GitHub</dt><dd><a href="{{ site.github_url }}">{{ site.github_url }}</a></dd></div>{% endif %}
+    {% if site.linkedin_url != "" %}<div><dt>LinkedIn</dt><dd><a href="{{ site.linkedin_url }}">{{ site.linkedin_url }}</a></dd></div>{% endif %}
+  </dl>
+</section>
+<script>
+(function () {
+  var b = document.getElementById('copy'), s = document.getElementById('copied');
+  if (!navigator.clipboard) return;
+  b.hidden = false;
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(b.dataset.email).then(
+      function () { s.textContent = 'Email copied'; },
+      function () { s.textContent = 'Copying was blocked. Select the address instead.'; });
+  });
+})();
+</script>

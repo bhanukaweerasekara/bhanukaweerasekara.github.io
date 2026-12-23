@@ -4,7 +4,7 @@ email: bhanukasmail@gmail.com
 
 # Add full profile URLs to show them on the Contact page. Leave empty to hide.
 github_url: ""
-linkedin_url: ""
+linkedin_url: "https://www.linkedin.com/in/bhanuka-weerasekara/"
 
 permalink: /blog/:title/
 exclude:

@@ -36,7 +36,8 @@ nav a:hover{border-color:var(--sky)}nav a[aria-current]{border-color:var(--orang
 .mail{color:inherit;font:800 clamp(1.35rem,4.5vw,2.75rem)/1.2 "Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em}
 .mailband .btn{background:#0c2a36;border-color:#0c2a36;color:#fff}.mailband :focus-visible{outline-color:#0c2a36}
 .post{max-width:46rem;padding-block:2rem 5rem}.post h1{font-size:clamp(2rem,5vw,3rem);margin-top:1rem}.post h2{margin-top:2.5rem}
-.post ul,.post ol{list-style:revert;padding-left:1.5rem}.post img{max-width:100%}
+.post p,.post ul,.post ol,.post pre{margin-block:1rem 0}.post h1+.meta{margin:.5rem 0 1.75rem}.post h2+*{margin-top:.75rem}.post h3{margin-top:2rem}.post li+li{margin-top:.4rem}
+.post ul,.post ol{list-style:revert;padding-left:1.5rem;max-width:62ch}.post img{max-width:100%}
 .post pre{overflow-x:auto;background:#0c2a36;color:#eaf4f8;padding:1.25rem;font-size:.9rem;border:1px solid var(--line)}
 .foot{border-top:1px solid var(--line)}.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;padding-block:2rem;color:var(--soft)}
 @media (max-width:48rem){.hero,.trio,.split{grid-template-columns:1fr}.hero{padding-block:1.5rem 3rem;gap:2rem}.trio{gap:2rem}.mosaic{max-width:26rem}.work li{grid-template-columns:3rem 1fr;gap:1rem}.glyph{width:3rem;height:3rem}nav{gap:1.25rem}}
